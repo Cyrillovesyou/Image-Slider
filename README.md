@@ -1,9 +1,9 @@
-Image Slider
+## Image Slider
 
 A simple and responsive Image Slider (Carousel) built using HTML, CSS, and JavaScript.
 The slider allows users to navigate through images using next/previous controls and can be extended with autoplay functionality.
 
-🚀 Features
+## 🚀 Features
 
 Smooth image transitions
 
@@ -15,7 +15,7 @@ Lightweight and beginner-friendly code
 
 Easy to customize and extend
 
-🛠️ Built With
+## 🛠️ Built With
 
 HTML – Structure
 
@@ -23,7 +23,7 @@ CSS – Styling and transitions
 
 JavaScript – Slider logic and interactivity
 
-📂 Project Structure
+## 📂 Project Structure
 image-slider/
 │
 ├── index.html
@@ -34,7 +34,7 @@ image-slider/
     ├── image2.jpg
     └── image3.jpg
 
-📸 How It Works
+## 📸 How It Works
 
 Images are placed inside a container.
 
